@@ -15,7 +15,7 @@ Install TAIA once. It puts a **TAIA icon on your desktop** and starts a short gu
 
 ## Mac (Apple Silicon or Intel)
 
-1. Find out which Mac you have: Apple menu, **About This Mac**. If **Chip** says Apple M1 or newer, download **TAIA-mac.zip** from the [latest release](https://github.com/TheMullingsLabs/taia-dist/releases/latest/download/TAIA-mac.zip). If it says Intel, download **TAIA-mac-intel.zip** from the [latest release](https://github.com/TheMullingsLabs/taia-dist/releases/latest/download/TAIA-mac-intel.zip).
+1. Find out which Mac you have: Apple menu, **About This Mac**. If **Chip** says Apple M1 or newer, download **TAIA-mac.dmg** from the [latest release](https://github.com/TheMullingsLabs/taia-dist/releases/latest/download/TAIA-mac.dmg). If it says Intel, download **TAIA-mac-intel.dmg** from the [latest release](https://github.com/TheMullingsLabs/taia-dist/releases/latest/download/TAIA-mac-intel.dmg).
 2. Open the downloaded file, then double-click **TAIA**. If your Mac asks whether to open it, click **Open**.
 3. Follow the guided setup in the Terminal window that opens. When it's done, the TAIA icon is on your desktop.
 
